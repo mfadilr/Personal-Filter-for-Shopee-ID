@@ -1,4 +1,4 @@
-# Personal-Filter-for-Shopee-ID
+# Personal Filter for Shopee ID (Userscript)
 Allows users to flag sellers in the _product search results_ page.
 
 Features:
