@@ -7,6 +7,9 @@ Features:
 
 (With new features I haven't had time to write about - feel free to try it yourself)
 
+### How to Install
+Like any other userscript, e.g. by using extensions like Violentmonkey or Tampermonkey.
+
 ### Disclaimer
 This is an unofficial, independent userscript intended for personal browsing customization.
 
