@@ -1,14 +1,20 @@
 # Personal Filter for Shopee ID (Userscript)
-Allows users to flag sellers in the _product search results_ page.
+Allows users to filter their _product search results_ page.
 
 Features:
-* Three modes: mark products by flagged sellers, hide products by flagged sellers, off (normal Shopee experience)
+* Flag specific products
+* Flag all products by a specific seller
+* Flag all products with discounts exceeding a set threshold
+* Flag products containing certain keywords in their product names
+
+Also features:
+* Three display modes for flagged search results: mark, hide, off (normal Shopee experience)
 * Import/export list of flagged sellers
 
-(With new features I haven't had time to write about - feel free to try it yourself)
+This userscript uses AI in its production.
 
 ### How to Install
-Like any other userscript, e.g. by using extensions like Violentmonkey or Tampermonkey.
+Use a userscript manager like with any other userscript, e.g. extensions like Violentmonkey or Tampermonkey.
 
 ### Disclaimer
 This is an unofficial, independent userscript intended for personal browsing customization.
