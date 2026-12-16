@@ -1068,7 +1068,7 @@
   keywordInput.rows = 4;
 
   keywordInput.placeholder =
-    'active\naktive\nstrap only\ntempered glass';
+    'casing\nstrap only\ntempered glass';
 
   const keywordHelp = el(
     'div',
