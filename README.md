@@ -9,12 +9,15 @@ Features:
 
 Also features:
 * Three display modes for flagged search results: mark, hide, off (normal Shopee experience)
-* Import/export list of flagged sellers
+* Import/export list of flags
 
-This userscript uses AI in its production.
+This userscript was developed with the assistance of AI.
 
 ### How to Install
 Use a userscript manager like with any other userscript, e.g. extensions like Violentmonkey or Tampermonkey.
+
+### Privacy
+Saved flags and notes are saved locally through the userscript manager.
 
 ### Disclaimer
 This is an unofficial, independent userscript intended for personal browsing customization.
