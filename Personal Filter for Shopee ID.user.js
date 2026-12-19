@@ -504,17 +504,6 @@
       display: none !important;
     }
 
-    /* Move flagged cards to the bottom */
-    .shopee-search-item-result__items
-    > .shopee-search-item-result__item:is(
-      .sf-marked-seller,
-      .sf-marked-product,
-      .sf-marked-discount,
-      .sf-marked-keyword
-    ) {
-      order: 9999 !important;
-    }
-
     .sf-card-control {
       position: absolute;
       top: 5px;
